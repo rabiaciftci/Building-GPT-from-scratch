@@ -1,0 +1,10 @@
+# Requirements for Assignment 1: Byte Pair Encoding (BPE) from Scratch
+# Note: BPE algorithm itself strictly uses only Python standard library.
+# The libraries below are used for data structures, tables, plots, and notebook execution.
+
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+jupyter>=1.0.0
+nbformat>=5.9.0
+ipykernel>=6.0.0

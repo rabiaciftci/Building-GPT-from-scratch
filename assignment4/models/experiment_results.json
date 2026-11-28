@@ -1,0 +1,561 @@
+{
+  "baseline": {
+    "num_params": 877616,
+    "init_loss": 7.101621150970459,
+    "expected_init_loss": 6.977281341630747,
+    "train_time": 794.0840775966644,
+    "history": {
+      "steps": [
+        0,
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200,
+        1400,
+        1600,
+        1800,
+        2000
+      ],
+      "train_loss": [
+        7.1118693351745605,
+        4.421835899353027,
+        3.9087774753570557,
+        3.7219693660736084,
+        3.6050467491149902,
+        3.490110158920288,
+        3.397718906402588,
+        3.308208703994751,
+        3.2631821632385254,
+        3.2044878005981445,
+        3.1561222076416016
+      ],
+      "val_loss": [
+        7.106177806854248,
+        4.533573150634766,
+        4.107402801513672,
+        3.938217878341675,
+        3.865018367767334,
+        3.7640862464904785,
+        3.718817710876465,
+        3.6611545085906982,
+        3.6015923023223877,
+        3.5972113609313965,
+        3.5272138118743896
+      ],
+      "final_train_loss": 3.3431811332702637
+    },
+    "val_pp_token": 63.36858201843455,
+    "val_pp_char": 4.757030214749103,
+    "test_pp_token": 91.12749920224499,
+    "test_pp_char": 5.946304220468273,
+    "wsj_pp_token": 333.83194431466796,
+    "wsj_pp_char": 10.017604617200236
+  },
+  "exp1": {
+    "250": {
+      "k": 250,
+      "vocab_size": 322,
+      "num_params": 684866,
+      "train_time": 669.0222916603088,
+      "history": {
+        "steps": [
+          0,
+          200,
+          400,
+          600,
+          800,
+          1000,
+          1200,
+          1400,
+          1600,
+          1800,
+          2000
+        ],
+        "train_loss": [
+          5.9683356285095215,
+          3.5940356254577637,
+          3.3271842002868652,
+          3.093585252761841,
+          2.933983564376831,
+          2.8314950466156006,
+          2.736009120941162,
+          2.6833605766296387,
+          2.648714542388916,
+          2.59101939201355,
+          2.564809799194336
+        ],
+        "val_loss": [
+          5.964001655578613,
+          3.6849145889282227,
+          3.496438980102539,
+          3.2986037731170654,
+          3.1593563556671143,
+          3.0573184490203857,
+          2.9953198432922363,
+          2.9601449966430664,
+          2.9081225395202637,
+          2.8990068435668945,
+          2.8564651012420654
+        ],
+        "final_train_loss": 2.664126396179199
+      },
+      "val_pp_token": 25.603890777327805,
+      "val_pp_char": 4.952133912984549,
+      "test_pp_token": 34.86632804351955,
+      "test_pp_char": 6.006641686784082
+    },
+    "4000": {
+      "k": 4000,
+      "vocab_size": 4072,
+      "num_params": 1648616,
+      "train_time": 1181.4130353927612,
+      "history": {
+        "steps": [
+          0,
+          200,
+          400,
+          600,
+          800,
+          1000,
+          1200,
+          1400,
+          1600,
+          1800,
+          2000
+        ],
+        "train_loss": [
+          8.428439140319824,
+          5.130425453186035,
+          4.6122026443481445,
+          4.319765090942383,
+          4.110376834869385,
+          3.926187753677368,
+          3.796346664428711,
+          3.6853485107421875,
+          3.59238862991333,
+          3.515334129333496,
+          3.4496285915374756
+        ],
+        "val_loss": [
+          8.42985725402832,
+          5.281361103057861,
+          4.906846523284912,
+          4.677912712097168,
+          4.617901802062988,
+          4.539920806884766,
+          4.506186485290527,
+          4.500819683074951,
+          4.475830078125,
+          4.492175102233887,
+          4.492208957672119
+        ],
+        "final_train_loss": 3.5748324394226074
+      },
+      "val_pp_token": 239.72358136797152,
+      "val_pp_char": 5.06327745304612,
+      "test_pp_token": 351.1477138780429,
+      "test_pp_char": 6.609057974733047
+    },
+    "1000": {
+      "k": 1000,
+      "vocab_size": 1072,
+      "num_params": 877616,
+      "train_time": 794.0840775966644,
+      "history": {
+        "steps": [
+          0,
+          200,
+          400,
+          600,
+          800,
+          1000,
+          1200,
+          1400,
+          1600,
+          1800,
+          2000
+        ],
+        "train_loss": [
+          7.1118693351745605,
+          4.421835899353027,
+          3.9087774753570557,
+          3.7219693660736084,
+          3.6050467491149902,
+          3.490110158920288,
+          3.397718906402588,
+          3.308208703994751,
+          3.2631821632385254,
+          3.2044878005981445,
+          3.1561222076416016
+        ],
+        "val_loss": [
+          7.106177806854248,
+          4.533573150634766,
+          4.107402801513672,
+          3.938217878341675,
+          3.865018367767334,
+          3.7640862464904785,
+          3.718817710876465,
+          3.6611545085906982,
+          3.6015923023223877,
+          3.5972113609313965,
+          3.5272138118743896
+        ],
+        "final_train_loss": 3.3431811332702637
+      },
+      "val_pp_token": 63.36858201843455,
+      "val_pp_char": 4.757030214749103,
+      "test_pp_token": 91.12749920224499,
+      "test_pp_char": 5.946304220468273
+    }
+  },
+  "exp2": {
+    "n_layer": {
+      "1": {
+        "n_layer": 1,
+        "num_params": 481840,
+        "train_time": 340.5174295902252,
+        "val_pp_token": 73.05297531414237,
+        "val_pp_char": 5.0182623335514975
+      },
+      "2": {
+        "n_layer": 2,
+        "num_params": 679728,
+        "train_time": 549.8782725334167,
+        "val_pp_token": 67.69272833008125,
+        "val_pp_char": 4.876546892838131
+      },
+      "3": {
+        "n_layer": 3,
+        "num_params": 877616,
+        "train_time": 794.0840775966644,
+        "val_pp_token": 63.36858201843455,
+        "val_pp_char": 4.757030214749103
+      }
+    },
+    "lr": {
+      "0.0003": {
+        "lr": 0.0003,
+        "num_params": 877616,
+        "train_time": 747.4072108268738,
+        "val_pp_token": 88.67183251055877,
+        "val_pp_char": 5.39740547578627
+      },
+      "0.003": {
+        "lr": 0.003,
+        "num_params": 877616,
+        "train_time": 748.1042642593384,
+        "val_pp_token": 60.31324761856044,
+        "val_pp_char": 4.66947957299659
+      },
+      "0.001": {
+        "lr": 0.001,
+        "num_params": 877616,
+        "train_time": 794.0840775966644,
+        "val_pp_token": 63.36858201843455,
+        "val_pp_char": 4.757030214749103
+      }
+    }
+  },
+  "exp3": {
+    "count_ngram": {
+      "model": "Count n-gram (A2)",
+      "test_pp_token": 569.2373865520209,
+      "test_pp_char": 12.263144413262037,
+      "wsj_pp_token": 735.4453239048789,
+      "wsj_pp_char": 13.702425990431703,
+      "params": 246955,
+      "param_label": "246,955 counts",
+      "train_time": 0.47750186920166016
+    },
+    "neural_ngram": {
+      "model": "Neural n-gram (A3)",
+      "test_pp_token": 182.91666565533998,
+      "test_pp_char": 7.830766845557182,
+      "wsj_pp_token": 314.5574733153527,
+      "wsj_pp_char": 9.78410796305867,
+      "params": 377136,
+      "param_label": "377,136 parameters",
+      "train_time": 18.812246799468994,
+      "history": {
+        "steps": [
+          0,
+          200,
+          400,
+          600,
+          800,
+          1000,
+          1200,
+          1400,
+          1600,
+          1800,
+          2000
+        ],
+        "train_loss": [
+          7.001506805419922,
+          5.093711853027344,
+          4.966633319854736,
+          4.795722007751465,
+          4.6920976638793945,
+          4.496816635131836,
+          4.401895523071289,
+          4.294317245483398,
+          4.1859893798828125,
+          4.185696601867676,
+          4.1148762702941895
+        ],
+        "val_loss": [
+          7.001432418823242,
+          5.1586012840271,
+          5.056481838226318,
+          4.954094886779785,
+          4.78101110458374,
+          4.709847927093506,
+          4.583298206329346,
+          4.549304008483887,
+          4.4196882247924805,
+          4.314894676208496,
+          4.371673107147217
+        ],
+        "final_train_loss": 3.7618935108184814
+      },
+      "final_train_loss": 3.7618935108184814
+    },
+    "gpt": {
+      "model": "GPT (A4)",
+      "test_pp_token": 91.12749920224499,
+      "test_pp_char": 5.946304220468273,
+      "wsj_pp_token": 333.83194431466796,
+      "wsj_pp_char": 10.017604617200236,
+      "params": 877616,
+      "param_label": "877,616 parameters",
+      "train_time": 794.0840775966644
+    }
+  },
+  "generation": {
+    "samples": {
+      "shall i compare thee": [
+        {
+          "seed": 0,
+          "text": "from the crenture earth,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 1,
+          "text": "thy horrister in his soul,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 2,
+          "text": "in them, the first mercy wey,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 3,
+          "text": "and my heart would enter'd as",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 4,
+          "text": "life with bear, good worthier",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 5,
+          "text": "action than my id,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 6,
+          "text": "by my proudly son:",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 7,
+          "text": "from thee,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 8,
+          "text": "return when,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 9,
+          "text": "very words some noble kinse",
+          "stopped_by": "eos"
+        }
+      ],
+      "to be or not to be": [
+        {
+          "seed": 0,
+          "text": "bat-brought we know",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 1,
+          "text": "paid to strike by power bol:",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 2,
+          "text": "redition and us think but i do pray",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 3,
+          "text": "glaw it over on; here charge his lucius,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 4,
+          "text": "borns; indeed,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 5,
+          "text": "childly by wilf her, that",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 6,
+          "text": "charged with",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 7,
+          "text": "loud?",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 8,
+          "text": "your husbd.",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 9,
+          "text": "soldier, speak by benvolio,",
+          "stopped_by": "eos"
+        }
+      ],
+      "my love is": [
+        {
+          "seed": 0,
+          "text": "her your ginmentation; breast,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 1,
+          "text": "thy horry's pointed teroath",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 2,
+          "text": "that shed-sir; and i will see her not one",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 3,
+          "text": "meltion with pricians, and it wept,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 4,
+          "text": "banish'd straight; since i hope,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 5,
+          "text": "abhorren.",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 6,
+          "text": "conquerest!",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 7,
+          "text": "death.",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 8,
+          "text": "not groans, gentle next is worthe faions,",
+          "stopped_by": "eos"
+        },
+        {
+          "seed": 9,
+          "text": "many that defeit offence! i would have scoping,",
+          "stopped_by": "eos"
+        }
+      ]
+    },
+    "argmax": {
+      "shall i compare thee": [
+        {
+          "text": "to the people;",
+          "stopped_by": "eos"
+        },
+        {
+          "text": "to the people;",
+          "stopped_by": "eos"
+        },
+        {
+          "text": "to the people;",
+          "stopped_by": "eos"
+        }
+      ],
+      "to be or not to be": [
+        {
+          "text": "fly.",
+          "stopped_by": "eos"
+        },
+        {
+          "text": "fly.",
+          "stopped_by": "eos"
+        },
+        {
+          "text": "fly.",
+          "stopped_by": "eos"
+        }
+      ],
+      "my love is": [
+        {
+          "text": "not to be fly.",
+          "stopped_by": "eos"
+        },
+        {
+          "text": "not to be fly.",
+          "stopped_by": "eos"
+        },
+        {
+          "text": "not to be fly.",
+          "stopped_by": "eos"
+        }
+      ]
+    },
+    "side_by_side": {
+      "shall i compare thee": {
+        "count": "worlwould l ;fortunten leonin, d! ck, mis!felh in, ould bid man: were m, e sethus ruttontioncame groom ys bear senhis call second sonshopolibearhad son then helwell'tis se. pano, e, isabellat! charprince wupon but prahappmenstake evmy pithinwomhos' them lemurmontastibeseey; ther, even wilt honour foii: seeth: sterds, camilloelizabeyoung whery montagucomfor:bid grohand unpomse. tio:",
+        "neural": "us my n a powst,",
+        "gpt": "from the crenture earth,"
+      },
+      "to be or not to be": {
+        "count": "leonwould l ;fortunten leonin, d! ck, mis!felh in, ould bid man: were m, e sethus ruttontioncame groom ys bear senhis call second sonshopolibearhad son then helwell'tis se. pano, e, isabellat! charprince wupon but prahappmenstake evmy pithinwomhos' them lemurmontastibeseey; ther, even wilt honour foii: seeth: sterds, camilloelizabeyoung whery montagucomfor:bid grohand unpomse. tio:",
+        "neural": "nigh. i love sword,",
+        "gpt": "bat-brought we know"
+      },
+      "my love is": {
+        "count": "beaheal ;fortunten leonin, d! ck, mis!felh in, ould bid man: were m, e sethus ruttontioncame groom ys bear senhis call second sonshopolibearhad son then helwell'tis se. pano, e, isabellat! charprince wupon but prahappmenstake evmy pithinwomhos' them lemurmontastibeseey; ther, even wilt honour foii: seeth: sterds, camilloelizabeyoung whery montagucomfor:bid grohand unpomse. tio:",
+        "neural": "dep, a courulme de it since say 'shoagildesert your cryou's derincentio:",
+        "gpt": "her your ginmentation; breast,"
+      }
+    },
+    "eos_count": 30,
+    "total_samples": 30,
+    "eos_percentage": 100.0
+  }
+}
